@@ -13,18 +13,18 @@ I'm **Bluebu**, a cross-disciplinary explorer working with AI, software and inte
 ## 01 — Featured work
 
 <a href="https://the-bluebu.github.io/microchem-desktop/">
-  <img src="https://raw.githubusercontent.com/The-Bluebu/microchem-desktop/v6.1.0-ui2.preview.5/docs/home.png" alt="Microchem 6.1 UI.2 Public Preview: the chemistry workbench" width="1200">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/microchem-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/microchem-light.svg">
+    <img src="assets/microchem-light.svg" alt="Microchem: A closer look at a world of matter. Paclitaxel computed conformer, hydrogen omitted." width="1200">
+  </picture>
 </a>
 
 ### [Microchem](https://github.com/The-Bluebu/microchem-desktop)
 
 **尽精微，见万象。 / A closer look at a world of matter.**
 
-An intelligent science workbench for chemistry classrooms. Turn a classroom question into an interactive demonstration with a teaching agent that calls chemistry tools.
-
-- Explore molecules and crystal structures; generate and inspect 3D conformations.
-- Create and control reaction animations, measure molecular geometry, and adjust virtual experiments.
-- Work with editable teaching projects and review scientific evidence before presenting.
+A science workbench for chemistry classrooms, built around a teaching agent and native scientific tools. Explore molecules and crystal structures, generate reaction animations, measure geometry, and conduct virtual experiments within editable teaching projects.
 
 Windows x64 · 6.1 Public Preview · Source available
 
