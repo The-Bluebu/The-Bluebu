@@ -12,47 +12,27 @@ I'm **Bluebu**, a cross-disciplinary explorer working with AI, software and inte
 
 ## 01 — Featured work
 
-<a href="https://github.com/The-Bluebu/judgment-os">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/judgment-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/judgment-light.svg">
-    <img src="assets/judgment-light.svg" alt="Judgment OS: compare four guidance conditions under one requirement set. Study design, not performance results." width="1200">
-  </picture>
+<a href="https://the-bluebu.github.io/microchem-desktop/">
+  <img src="https://raw.githubusercontent.com/The-Bluebu/microchem-desktop/v6.1.0-ui2.preview.5/docs/home.png" alt="Microchem 6.1 UI.2 Public Preview: the chemistry workbench" width="1200">
 </a>
 
-### [Judgment OS](https://github.com/The-Bluebu/judgment-os)
+### [Microchem](https://github.com/The-Bluebu/microchem-desktop)
 
-**Test what your agent's Skills actually change.**
+**尽精微，见万象。 / A closer look at a world of matter.**
 
-An offline-first evaluation toolkit for Agent Skills and prompts. Compare guidance under the same requirements; keep failures, missing runs and review limitations visible.
+An intelligent science workbench for chemistry classrooms. Turn a classroom question into an interactive demonstration with a teaching agent that calls chemistry tools.
 
-Python 3.11+ · Standard-library runtime · MIT
+- Explore molecules and crystal structures; generate and inspect 3D conformations.
+- Create and control reaction animations, measure molecular geometry, and adjust virtual experiments.
+- Work with editable teaching projects and review scientific evidence before presenting.
 
-[Source](https://github.com/The-Bluebu/judgment-os) · [Releases](https://github.com/The-Bluebu/judgment-os/releases) · [Walkthrough](https://github.com/The-Bluebu/judgment-os/blob/main/docs/QUICKSTART.md) · [Evidence & limits](https://github.com/The-Bluebu/judgment-os/blob/main/docs/launch/EVIDENCE.md)
+Windows x64 · 6.1 Public Preview · Source available
 
-<sub>The optional meta-Skill is experimental. A general advantage over a one-sentence reminder has not been established.</sub>
+[Website & interactive demos](https://the-bluebu.github.io/microchem-desktop/) · [Source](https://github.com/The-Bluebu/microchem-desktop) · [Download](https://github.com/The-Bluebu/microchem-desktop/releases/tag/v6.1.0-ui2.preview.5) · [License](https://github.com/The-Bluebu/microchem-desktop/blob/v6.1.0-ui2.preview.5/LICENSE)
+
+<sub>Free for noncommercial use without application. Commercial use requires separate written permission. Classic tools work without an API; AI-assisted features require your own API key. Teachers review scientific results before use.</sub>
 
 ## 02 — Other ways of making
-
-### [Microchem Desktop · 微观化学演示台](https://github.com/The-Bluebu/microchem-desktop)
-
-**Make molecular structure something you can explore.**
-
-A Windows classroom application for rotating molecules, building crystal packings and walking through chemical reasoning. Core functions run offline with bundled RDKit.
-
-Windows x64 · Published desktop application · Public distribution repository
-
-[Download & demos](https://github.com/The-Bluebu/microchem-desktop#readme) · [Usage permission](https://github.com/The-Bluebu/microchem-desktop/blob/codex/public-release/docs/PERMISSION.md)
-
-<sub>Downloadable software; prior written permission is required for use. Commercial use is prohibited. Full application source is not public.</sub>
-
----
-
-### [dsh-wallpaper](https://github.com/The-Bluebu/dsh-wallpaper)
-
-Local images and video as a configurable background for DeepSeek Harness. A small experiment in the atmosphere of everyday software.
-
-JavaScript · Harness plugin · MIT · [Demo & setup](https://github.com/The-Bluebu/dsh-wallpaper#readme)
 
 ### [Windows App Relocation Diagnosis](https://github.com/The-Bluebu/windows-app-relocation-diagnosis)
 
